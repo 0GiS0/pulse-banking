@@ -7,7 +7,6 @@ import com.returngis.pulse.model.AccountType;
 import org.springframework.stereotype.Component;
 
 import java.math.BigDecimal;
-import java.time.LocalDateTime;
 import java.util.Random;
 
 @Component
@@ -35,7 +34,6 @@ public class AccountMapper {
         account.setType(request.type() != null ? request.type() : AccountType.CHECKING);
         account.setCurrency(request.currency() != null ? request.currency() : "EUR");
         account.setActive(true);
-        account.setCreatedAt(LocalDateTime.now());
         return account;
     }
 
