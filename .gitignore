@@ -11,6 +11,9 @@ hs_err_pid*
 build/
 !gradle/wrapper/gradle-wrapper.jar
 
+# Frontend build output
+frontend/dist/
+
 # IDE
 .idea/
 *.iml
