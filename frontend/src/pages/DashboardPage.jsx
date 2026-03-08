@@ -21,7 +21,7 @@ export default function DashboardPage() {
   const { data: summary, loading, error } = useApi(() => api.getDashboardSummary());
 
   const totalBalance = summary?.totalBalance ?? 0;
-  const activeAccounts = summary?.activeAccounts ?? 0;
+  const activeAccounts = summary?.activeAccounts ?? summary?.numberOfAccounts ?? 0;
   const monthlyIncome = summary?.monthlyIncome ?? 0;
   const monthlyExpenses = summary?.monthlyExpenses ?? 0;
   const transactions = summary?.recentTransactions ?? [];
